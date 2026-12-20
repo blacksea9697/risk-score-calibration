@@ -1,59 +1,22 @@
-# PII Risk Score Calibration
+# Risk Score Calibration
 
-대화에서 화자를 특정할 수 있게 된 시점과 첫 경보 사이에는 몇 턴의 차이가 있을까? 합성 대화 150건을 이용해 **속성값의 희소도와 유형별 가중치에 따라 재식별 위험 경보의 시점과 오탐률이 어떻게 달라지는지** 비교한다.
+We study how calibrating risk scores affects the timing of re-identification alerts and the rate of false alarms. We compare four scoring methods using 150 synthetic conversations.
 
-> **연구 배경 · [KCC 2026 발표 목록](https://sites.google.com/dgu.ac.kr/plass/publications)**
->
-> 이영섭, 박승운, 손은영, 손윤식. 「멀티턴 대화의 재식별 위험 산출: 고정 휴리스틱의 한계와 보정 지향형 프레임워크」. *2026 한국컴퓨터종합학술대회 논문집*, 1517–1519쪽.
->
-> [Applied Sciences 논문 §4.5.2](https://doi.org/10.3390/app16083680)의 IPP를 기준으로 KCC에서 다룬 가중치와 임계값 보정 문제를 실험한다. 아래 수치는 이 저장소의 합성 대화로 새로 측정했다.
+[KCC 2026](https://sites.google.com/dgu.ac.kr/plass/publications) · [IPP baseline](https://doi.org/10.3390/app16083680) · [Synthetic data](examples/)
 
-[점수 계산](scoring.py) · [가중치와 임계값 보정](calibration.py) · [실험 절차](experiment.py) · [평가 지표](metrics.py)
-
-## 데모와 테스트
-
-Python 3.13에서 검증했다. 표준 라이브러리와 저장소에 포함된 [합성 데이터](examples/)를 사용한다. 저장소 루트에서 실행한다.
+## Demo
 
 ```bash
 python -X utf8 demo.py
-python -X utf8 demo.py --dialogue D005
-python -X utf8 demo.py --output results.json
+```
+
+For a turn-by-turn view, add `--dialogue D005 --all-turns`.
+
+<details>
+<summary>Run tests (Python 3.13)</summary>
+
+```bash
 python -X utf8 -m unittest discover -s tests
 ```
 
-기본 데모는 네 조건의 성능과 대화별 최초 경보 예시를 출력한다. `--dialogue D005`에 `--all-turns`를 붙이면 모든 턴을 볼 수 있다. `--output`은 평가 대화 30건의 점수와 경보를 포함한 실험 결과를 새 파일에 저장한다.
-
-## 합성 데이터와 위험 발생 기준
-
-가상 인물 300명의 명부에서 화자 150명을 뽑아 대화를 한 건씩 구성했다. 대화마다 생년월일, 우편번호, 지역, 직업, 소속 기관, 학교, 나이 중 2~5개를 골라 [속성별 공개 턴](examples/disclosure_schedules.json)을 기록했다. 12·18·24턴 대화가 각각 50건으로 총 2,700턴이다.
-
-- **위험 발생 시점**은 그때까지 공개된 값으로 명부의 후보가 처음 한 명으로 좁혀진 턴이다.
-- **최초 경보 시점**은 누적 위험 점수가 임계값을 처음 초과하는 턴이다. 예를 들어 D005에서는 5턴에 후보가 16명에서 1명으로 줄었고, Fixed는 5턴에, IPP는 6턴에 경보를 냈다.
-
-## 네 가지 실험 조건
-
-화자가 겹치지 않도록 학습 90건, 보정 30건, 평가 30건으로 나눴다(분할 시드 42). 학습 대화에서만 희소도와 엔트로피를 계산했다. IPP를 제외한 세 조건은 희소도 반영 강도를 0.10으로 두고, 보정 대화에서 각 임계값을 선정했다. 경보 판정에는 반올림 전 임계값을 사용한다.
-
-| 데모 표기 | 유형별 가중치 | 희소도 반영 | 임계값 |
-|---|---|---|---:|
-| IPP | IPP(Identifiability Pressure Proxy) 기본 가중치 | 없음 | 4.5000 |
-| Fixed | IPP와 동일 | 적용 | 4.7318 |
-| Entropy | 학습 데이터의 속성별 엔트로피로 계산 | 적용 | 4.4815 |
-| Search | 무작위 탐색(시드 7)으로 생성한 1,000개 후보 중 보정 단계에서 563번 선정 | 적용 | 4.8704 |
-
-## 평가 결과
-
-가중치와 임계값을 고정한 뒤 평가 대화 30건(552턴)에 적용했다. 아래 표의 수치는 반올림했다.
-
-| 조건 | OW@5 ↑ | MAE(턴) ↓ | AUROC ↑ | Overall AUROC ↑ | FAR ↓ |
-|---|---:|---:|---:|---:|---:|
-| IPP | 82.61% | 1.864 | 0.9621 | 0.9503 | 42.86% |
-| Fixed | 82.61% | **1.773** | 0.9648 | **0.9532** | 42.86% |
-| Entropy | 78.26% | 2.000 | 0.9353 | 0.9377 | 57.14% |
-| Search | 78.26% | 2.136 | **0.9651** | 0.9461 | 57.14% |
-
-- **OW@5**는 위험 발생 대화 23건 중 최초 경보가 위험 발생 전후 5턴 이내인 비율이다. **MAE**는 위험 발생 대화 중 경보가 울린 22건에서 계산한 평균 절대 시점 오차다.
-- **AUROC**는 위험 발생 대화의 턴만, **Overall AUROC**는 평가 대화의 모든 턴을 사용한다. 위험이 발생한 턴부터 양성으로 분류한다.
-- **FAR**은 위험이 발생하지 않은 7건 중 한 번이라도 경보가 울린 비율이다. IPP와 Fixed는 3건, Entropy와 Search는 4건에서 오탐이 발생했다.
-
-이번 평가에서 **Fixed와 IPP는 모두 23건 중 19건을 위험 발생 전후 5턴 이내에 탐지**했다. Fixed는 평균 시점 오차가 가장 작았고, Search는 위험 발생 대화에서 AUROC가 가장 높았다.
+</details>
