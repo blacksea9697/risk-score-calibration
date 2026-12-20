@@ -1,0 +1,32 @@
+# Python environments, bytecode and test caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local configuration and credentials
+.env*
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local runs and research artifacts
+*.log
+*.jsonl
+test_logs/
+*.pdf
+/results.json
+/results-*.json
+
+# Editor and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

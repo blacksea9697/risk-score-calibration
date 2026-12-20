@@ -1,0 +1,3658 @@
+{
+  "metadata": {
+    "synthetic": true,
+    "seed": 42
+  },
+  "dialogues": [
+    {
+      "dialogue_id": "D001",
+      "person_id": "P058",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 14,
+          "type": "SCHOOL",
+          "value": "물결대학교"
+        },
+        {
+          "turn": 22,
+          "type": "LOCATION",
+          "value": "가람시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D002",
+      "person_id": "P013",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 8,
+          "type": "AGE",
+          "value": 30
+        },
+        {
+          "turn": 9,
+          "type": "SCHOOL",
+          "value": "나래대학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D003",
+      "person_id": "P141",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "ZIP5",
+          "value": "97001"
+        },
+        {
+          "turn": 4,
+          "type": "SCHOOL",
+          "value": "온샘대학교"
+        },
+        {
+          "turn": 8,
+          "type": "DOB",
+          "value": "2000-02-22"
+        },
+        {
+          "turn": 10,
+          "type": "OCCUPATION",
+          "value": "디자이너"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D004",
+      "person_id": "P126",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "AGE",
+          "value": 39
+        },
+        {
+          "turn": 8,
+          "type": "OCCUPATION",
+          "value": "사서"
+        },
+        {
+          "turn": 11,
+          "type": "LOCATION",
+          "value": "다온시"
+        },
+        {
+          "turn": 18,
+          "type": "ORG",
+          "value": "가람중앙도서관"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D005",
+      "person_id": "P115",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "ZIP5",
+          "value": "95002"
+        },
+        {
+          "turn": 5,
+          "type": "OCCUPATION",
+          "value": "사서"
+        },
+        {
+          "turn": 6,
+          "type": "LOCATION",
+          "value": "마루시"
+        },
+        {
+          "turn": 9,
+          "type": "ORG",
+          "value": "누리정보도서관"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D006",
+      "person_id": "P072",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 6,
+          "type": "OCCUPATION",
+          "value": "개발자"
+        },
+        {
+          "turn": 9,
+          "type": "SCHOOL",
+          "value": "온샘대학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D007",
+      "person_id": "P053",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "DOB",
+          "value": "2000-02-22"
+        },
+        {
+          "turn": 4,
+          "type": "AGE",
+          "value": 26
+        },
+        {
+          "turn": 9,
+          "type": "LOCATION",
+          "value": "마루시"
+        },
+        {
+          "turn": 19,
+          "type": "ZIP5",
+          "value": "95003"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D008",
+      "person_id": "P280",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 4,
+          "type": "ORG",
+          "value": "해솔소프트"
+        },
+        {
+          "turn": 14,
+          "type": "OCCUPATION",
+          "value": "영업직"
+        },
+        {
+          "turn": 17,
+          "type": "LOCATION",
+          "value": "누리시"
+        },
+        {
+          "turn": 20,
+          "type": "AGE",
+          "value": 35
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D009",
+      "person_id": "P045",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "OCCUPATION",
+          "value": "연구원"
+        },
+        {
+          "turn": 7,
+          "type": "ORG",
+          "value": "다온과학연구소"
+        },
+        {
+          "turn": 9,
+          "type": "ZIP5",
+          "value": "95003"
+        },
+        {
+          "turn": 12,
+          "type": "LOCATION",
+          "value": "마루시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D010",
+      "person_id": "P217",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "AGE",
+          "value": 36
+        },
+        {
+          "turn": 6,
+          "type": "ORG",
+          "value": "가람중앙도서관"
+        },
+        {
+          "turn": 7,
+          "type": "ZIP5",
+          "value": "92002"
+        },
+        {
+          "turn": 10,
+          "type": "LOCATION",
+          "value": "누리시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D011",
+      "person_id": "P017",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 5,
+          "type": "SCHOOL",
+          "value": "나래대학교"
+        },
+        {
+          "turn": 7,
+          "type": "DOB",
+          "value": "1972-05-15"
+        },
+        {
+          "turn": 9,
+          "type": "LOCATION",
+          "value": "소담시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D012",
+      "person_id": "P016",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 5,
+          "type": "LOCATION",
+          "value": "다온시"
+        },
+        {
+          "turn": 7,
+          "type": "OCCUPATION",
+          "value": "사무직"
+        },
+        {
+          "turn": 18,
+          "type": "AGE",
+          "value": 37
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D013",
+      "person_id": "P048",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 6,
+          "type": "OCCUPATION",
+          "value": "디자이너"
+        },
+        {
+          "turn": 22,
+          "type": "SCHOOL",
+          "value": "나래대학교"
+        },
+        {
+          "turn": 24,
+          "type": "AGE",
+          "value": 45
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D014",
+      "person_id": "P112",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "ORG",
+          "value": "해솔의료원"
+        },
+        {
+          "turn": 10,
+          "type": "AGE",
+          "value": 29
+        },
+        {
+          "turn": 13,
+          "type": "LOCATION",
+          "value": "마루시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D015",
+      "person_id": "P120",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 7,
+          "type": "LOCATION",
+          "value": "나래시"
+        },
+        {
+          "turn": 8,
+          "type": "ZIP5",
+          "value": "97001"
+        },
+        {
+          "turn": 9,
+          "type": "OCCUPATION",
+          "value": "사무직"
+        },
+        {
+          "turn": 15,
+          "type": "AGE",
+          "value": 34
+        },
+        {
+          "turn": 18,
+          "type": "SCHOOL",
+          "value": "한결대학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D016",
+      "person_id": "P259",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 10,
+          "type": "AGE",
+          "value": 39
+        },
+        {
+          "turn": 17,
+          "type": "SCHOOL",
+          "value": "달빛대학교"
+        },
+        {
+          "turn": 21,
+          "type": "ZIP5",
+          "value": "95001"
+        },
+        {
+          "turn": 22,
+          "type": "DOB",
+          "value": "1987-07-05"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D017",
+      "person_id": "P014",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "ORG",
+          "value": "소담데이터"
+        },
+        {
+          "turn": 4,
+          "type": "LOCATION",
+          "value": "한울시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D018",
+      "person_id": "P102",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "SCHOOL",
+          "value": "솔빛대학교"
+        },
+        {
+          "turn": 3,
+          "type": "LOCATION",
+          "value": "나래시"
+        },
+        {
+          "turn": 4,
+          "type": "ZIP5",
+          "value": "97003"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D019",
+      "person_id": "P293",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "DOB",
+          "value": "1999-10-07"
+        },
+        {
+          "turn": 15,
+          "type": "ZIP5",
+          "value": "91001"
+        },
+        {
+          "turn": 20,
+          "type": "OCCUPATION",
+          "value": "디자이너"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D020",
+      "person_id": "P215",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 4,
+          "type": "OCCUPATION",
+          "value": "개발자"
+        },
+        {
+          "turn": 7,
+          "type": "SCHOOL",
+          "value": "구름대학교"
+        },
+        {
+          "turn": 8,
+          "type": "ORG",
+          "value": "소담데이터"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D021",
+      "person_id": "P113",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "OCCUPATION",
+          "value": "사무직"
+        },
+        {
+          "turn": 2,
+          "type": "ZIP5",
+          "value": "98002"
+        },
+        {
+          "turn": 11,
+          "type": "SCHOOL",
+          "value": "새봄대학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D022",
+      "person_id": "P230",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "AGE",
+          "value": 50
+        },
+        {
+          "turn": 4,
+          "type": "OCCUPATION",
+          "value": "영업직"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D023",
+      "person_id": "P143",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 15,
+          "type": "AGE",
+          "value": 29
+        },
+        {
+          "turn": 17,
+          "type": "SCHOOL",
+          "value": "새봄대학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D024",
+      "person_id": "P004",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "DOB",
+          "value": "1996-11-28"
+        },
+        {
+          "turn": 8,
+          "type": "ORG",
+          "value": "다온과학연구소"
+        },
+        {
+          "turn": 9,
+          "type": "ZIP5",
+          "value": "98001"
+        },
+        {
+          "turn": 12,
+          "type": "AGE",
+          "value": 30
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D025",
+      "person_id": "P082",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 14,
+          "type": "ORG",
+          "value": "해솔소프트"
+        },
+        {
+          "turn": 17,
+          "type": "AGE",
+          "value": 54
+        },
+        {
+          "turn": 20,
+          "type": "LOCATION",
+          "value": "마루시"
+        },
+        {
+          "turn": 24,
+          "type": "OCCUPATION",
+          "value": "개발자"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D026",
+      "person_id": "P291",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 9,
+          "type": "AGE",
+          "value": 27
+        },
+        {
+          "turn": 15,
+          "type": "ORG",
+          "value": "소담데이터"
+        },
+        {
+          "turn": 16,
+          "type": "OCCUPATION",
+          "value": "연구원"
+        },
+        {
+          "turn": 24,
+          "type": "ZIP5",
+          "value": "93003"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D027",
+      "person_id": "P175",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 9,
+          "type": "AGE",
+          "value": 32
+        },
+        {
+          "turn": 17,
+          "type": "ZIP5",
+          "value": "98001"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D028",
+      "person_id": "P278",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 4,
+          "type": "OCCUPATION",
+          "value": "영업직"
+        },
+        {
+          "turn": 5,
+          "type": "SCHOOL",
+          "value": "푸른숲대학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D029",
+      "person_id": "P080",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 9,
+          "type": "OCCUPATION",
+          "value": "영업직"
+        },
+        {
+          "turn": 11,
+          "type": "DOB",
+          "value": "2000-02-22"
+        },
+        {
+          "turn": 15,
+          "type": "LOCATION",
+          "value": "해솔시"
+        },
+        {
+          "turn": 17,
+          "type": "ZIP5",
+          "value": "94003"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D030",
+      "person_id": "P111",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "ORG",
+          "value": "가람초등학교"
+        },
+        {
+          "turn": 4,
+          "type": "DOB",
+          "value": "1997-11-05"
+        },
+        {
+          "turn": 7,
+          "type": "ZIP5",
+          "value": "97003"
+        },
+        {
+          "turn": 12,
+          "type": "AGE",
+          "value": 29
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D031",
+      "person_id": "P173",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 6,
+          "type": "DOB",
+          "value": "1994-10-29"
+        },
+        {
+          "turn": 8,
+          "type": "OCCUPATION",
+          "value": "교사"
+        },
+        {
+          "turn": 9,
+          "type": "SCHOOL",
+          "value": "솔빛대학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D032",
+      "person_id": "P294",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "OCCUPATION",
+          "value": "영업직"
+        },
+        {
+          "turn": 13,
+          "type": "DOB",
+          "value": "1977-10-13"
+        },
+        {
+          "turn": 19,
+          "type": "ZIP5",
+          "value": "92002"
+        },
+        {
+          "turn": 23,
+          "type": "AGE",
+          "value": 49
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D033",
+      "person_id": "P288",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 13,
+          "type": "AGE",
+          "value": 28
+        },
+        {
+          "turn": 16,
+          "type": "ORG",
+          "value": "해솔소프트"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D034",
+      "person_id": "P195",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 5,
+          "type": "DOB",
+          "value": "1979-08-25"
+        },
+        {
+          "turn": 7,
+          "type": "LOCATION",
+          "value": "한울시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D035",
+      "person_id": "P050",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 7,
+          "type": "AGE",
+          "value": 43
+        },
+        {
+          "turn": 8,
+          "type": "OCCUPATION",
+          "value": "디자이너"
+        },
+        {
+          "turn": 9,
+          "type": "ORG",
+          "value": "마루시스템즈"
+        },
+        {
+          "turn": 16,
+          "type": "ZIP5",
+          "value": "91002"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D036",
+      "person_id": "P184",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 11,
+          "type": "OCCUPATION",
+          "value": "개발자"
+        },
+        {
+          "turn": 13,
+          "type": "DOB",
+          "value": "1973-08-23"
+        },
+        {
+          "turn": 22,
+          "type": "AGE",
+          "value": 53
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D037",
+      "person_id": "P177",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "SCHOOL",
+          "value": "온샘대학교"
+        },
+        {
+          "turn": 13,
+          "type": "ZIP5",
+          "value": "97003"
+        },
+        {
+          "turn": 18,
+          "type": "OCCUPATION",
+          "value": "디자이너"
+        },
+        {
+          "turn": 19,
+          "type": "AGE",
+          "value": 52
+        },
+        {
+          "turn": 22,
+          "type": "LOCATION",
+          "value": "나래시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D038",
+      "person_id": "P136",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 5,
+          "type": "DOB",
+          "value": "1981-12-16"
+        },
+        {
+          "turn": 6,
+          "type": "AGE",
+          "value": 45
+        },
+        {
+          "turn": 15,
+          "type": "OCCUPATION",
+          "value": "간호사"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D039",
+      "person_id": "P023",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 11,
+          "type": "DOB",
+          "value": "1980-11-07"
+        },
+        {
+          "turn": 13,
+          "type": "LOCATION",
+          "value": "다온시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D040",
+      "person_id": "P236",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 5,
+          "type": "ZIP5",
+          "value": "91002"
+        },
+        {
+          "turn": 7,
+          "type": "OCCUPATION",
+          "value": "디자이너"
+        },
+        {
+          "turn": 11,
+          "type": "LOCATION",
+          "value": "가람시"
+        },
+        {
+          "turn": 12,
+          "type": "ORG",
+          "value": "마루시스템즈"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D041",
+      "person_id": "P064",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "AGE",
+          "value": 44
+        },
+        {
+          "turn": 6,
+          "type": "DOB",
+          "value": "1982-07-01"
+        },
+        {
+          "turn": 9,
+          "type": "OCCUPATION",
+          "value": "연구원"
+        },
+        {
+          "turn": 12,
+          "type": "SCHOOL",
+          "value": "새봄대학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D042",
+      "person_id": "P194",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "ZIP5",
+          "value": "95002"
+        },
+        {
+          "turn": 5,
+          "type": "SCHOOL",
+          "value": "푸른숲대학교"
+        },
+        {
+          "turn": 7,
+          "type": "DOB",
+          "value": "1999-10-30"
+        },
+        {
+          "turn": 8,
+          "type": "ORG",
+          "value": "마루시스템즈"
+        },
+        {
+          "turn": 20,
+          "type": "OCCUPATION",
+          "value": "영업직"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D043",
+      "person_id": "P041",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 4,
+          "type": "ZIP5",
+          "value": "94002"
+        },
+        {
+          "turn": 5,
+          "type": "AGE",
+          "value": 42
+        },
+        {
+          "turn": 8,
+          "type": "OCCUPATION",
+          "value": "개발자"
+        },
+        {
+          "turn": 10,
+          "type": "DOB",
+          "value": "1984-07-13"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D044",
+      "person_id": "P151",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 4,
+          "type": "AGE",
+          "value": 37
+        },
+        {
+          "turn": 6,
+          "type": "LOCATION",
+          "value": "나래시"
+        },
+        {
+          "turn": 10,
+          "type": "ZIP5",
+          "value": "97002"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D045",
+      "person_id": "P186",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "DOB",
+          "value": "1983-08-21"
+        },
+        {
+          "turn": 10,
+          "type": "ORG",
+          "value": "미르회계법인"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D046",
+      "person_id": "P148",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 13,
+          "type": "ORG",
+          "value": "다온과학연구소"
+        },
+        {
+          "turn": 23,
+          "type": "SCHOOL",
+          "value": "구름대학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D047",
+      "person_id": "P266",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "ZIP5",
+          "value": "91003"
+        },
+        {
+          "turn": 5,
+          "type": "DOB",
+          "value": "1994-08-18"
+        },
+        {
+          "turn": 10,
+          "type": "ORG",
+          "value": "마루시스템즈"
+        },
+        {
+          "turn": 12,
+          "type": "AGE",
+          "value": 32
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D048",
+      "person_id": "P181",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "AGE",
+          "value": 29
+        },
+        {
+          "turn": 12,
+          "type": "ORG",
+          "value": "해솔소프트"
+        },
+        {
+          "turn": 14,
+          "type": "DOB",
+          "value": "1997-11-05"
+        },
+        {
+          "turn": 18,
+          "type": "LOCATION",
+          "value": "해솔시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D049",
+      "person_id": "P018",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 4,
+          "type": "ORG",
+          "value": "한울병원"
+        },
+        {
+          "turn": 7,
+          "type": "SCHOOL",
+          "value": "솔빛대학교"
+        },
+        {
+          "turn": 14,
+          "type": "LOCATION",
+          "value": "마루시"
+        },
+        {
+          "turn": 16,
+          "type": "DOB",
+          "value": "1998-01-16"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D050",
+      "person_id": "P012",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 6,
+          "type": "LOCATION",
+          "value": "해솔시"
+        },
+        {
+          "turn": 9,
+          "type": "SCHOOL",
+          "value": "나래대학교"
+        },
+        {
+          "turn": 10,
+          "type": "OCCUPATION",
+          "value": "사무직"
+        },
+        {
+          "turn": 14,
+          "type": "ZIP5",
+          "value": "94001"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D051",
+      "person_id": "P170",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 8,
+          "type": "AGE",
+          "value": 42
+        },
+        {
+          "turn": 12,
+          "type": "ORG",
+          "value": "소담데이터"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D052",
+      "person_id": "P059",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "OCCUPATION",
+          "value": "사무직"
+        },
+        {
+          "turn": 4,
+          "type": "SCHOOL",
+          "value": "솔빛대학교"
+        },
+        {
+          "turn": 5,
+          "type": "ORG",
+          "value": "마루시스템즈"
+        },
+        {
+          "turn": 8,
+          "type": "LOCATION",
+          "value": "마루시"
+        },
+        {
+          "turn": 12,
+          "type": "ZIP5",
+          "value": "95002"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D053",
+      "person_id": "P198",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "AGE",
+          "value": 39
+        },
+        {
+          "turn": 6,
+          "type": "OCCUPATION",
+          "value": "개발자"
+        },
+        {
+          "turn": 8,
+          "type": "ORG",
+          "value": "마루시스템즈"
+        },
+        {
+          "turn": 12,
+          "type": "SCHOOL",
+          "value": "새봄대학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D054",
+      "person_id": "P075",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 9,
+          "type": "ZIP5",
+          "value": "98003"
+        },
+        {
+          "turn": 11,
+          "type": "OCCUPATION",
+          "value": "개발자"
+        },
+        {
+          "turn": 12,
+          "type": "AGE",
+          "value": 41
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D055",
+      "person_id": "P021",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "LOCATION",
+          "value": "나래시"
+        },
+        {
+          "turn": 7,
+          "type": "ORG",
+          "value": "소담데이터"
+        },
+        {
+          "turn": 8,
+          "type": "AGE",
+          "value": 52
+        },
+        {
+          "turn": 17,
+          "type": "DOB",
+          "value": "1974-12-02"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D056",
+      "person_id": "P219",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 8,
+          "type": "SCHOOL",
+          "value": "한결대학교"
+        },
+        {
+          "turn": 18,
+          "type": "OCCUPATION",
+          "value": "영업직"
+        },
+        {
+          "turn": 23,
+          "type": "AGE",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D057",
+      "person_id": "P060",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "OCCUPATION",
+          "value": "행정직"
+        },
+        {
+          "turn": 3,
+          "type": "SCHOOL",
+          "value": "솔빛대학교"
+        },
+        {
+          "turn": 4,
+          "type": "AGE",
+          "value": 39
+        },
+        {
+          "turn": 10,
+          "type": "ORG",
+          "value": "가람초등학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D058",
+      "person_id": "P222",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 10,
+          "type": "OCCUPATION",
+          "value": "사무직"
+        },
+        {
+          "turn": 19,
+          "type": "SCHOOL",
+          "value": "별빛대학교"
+        },
+        {
+          "turn": 22,
+          "type": "ZIP5",
+          "value": "98001"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D059",
+      "person_id": "P026",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 12,
+          "type": "LOCATION",
+          "value": "나래시"
+        },
+        {
+          "turn": 14,
+          "type": "OCCUPATION",
+          "value": "개발자"
+        },
+        {
+          "turn": 17,
+          "type": "ORG",
+          "value": "마루시스템즈"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D060",
+      "person_id": "P098",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 6,
+          "type": "SCHOOL",
+          "value": "한결대학교"
+        },
+        {
+          "turn": 12,
+          "type": "ORG",
+          "value": "다온고등학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D061",
+      "person_id": "P295",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 8,
+          "type": "SCHOOL",
+          "value": "달빛대학교"
+        },
+        {
+          "turn": 9,
+          "type": "OCCUPATION",
+          "value": "교사"
+        },
+        {
+          "turn": 10,
+          "type": "LOCATION",
+          "value": "한울시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D062",
+      "person_id": "P117",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 4,
+          "type": "DOB",
+          "value": "1980-03-28"
+        },
+        {
+          "turn": 6,
+          "type": "SCHOOL",
+          "value": "달빛대학교"
+        },
+        {
+          "turn": 7,
+          "type": "ZIP5",
+          "value": "94003"
+        },
+        {
+          "turn": 18,
+          "type": "LOCATION",
+          "value": "해솔시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D063",
+      "person_id": "P163",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "SCHOOL",
+          "value": "새봄대학교"
+        },
+        {
+          "turn": 4,
+          "type": "OCCUPATION",
+          "value": "행정직"
+        },
+        {
+          "turn": 5,
+          "type": "LOCATION",
+          "value": "소담시"
+        },
+        {
+          "turn": 11,
+          "type": "ORG",
+          "value": "다온과학연구소"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D064",
+      "person_id": "P214",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 5,
+          "type": "LOCATION",
+          "value": "소담시"
+        },
+        {
+          "turn": 9,
+          "type": "ZIP5",
+          "value": "96003"
+        },
+        {
+          "turn": 18,
+          "type": "AGE",
+          "value": 27
+        },
+        {
+          "turn": 23,
+          "type": "DOB",
+          "value": "1999-10-30"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D065",
+      "person_id": "P094",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 5,
+          "type": "DOB",
+          "value": "1997-09-16"
+        },
+        {
+          "turn": 10,
+          "type": "AGE",
+          "value": 29
+        },
+        {
+          "turn": 23,
+          "type": "ORG",
+          "value": "새봄기술연구원"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D066",
+      "person_id": "P042",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "SCHOOL",
+          "value": "솔빛대학교"
+        },
+        {
+          "turn": 4,
+          "type": "OCCUPATION",
+          "value": "연구원"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D067",
+      "person_id": "P095",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "ORG",
+          "value": "마루시스템즈"
+        },
+        {
+          "turn": 3,
+          "type": "LOCATION",
+          "value": "누리시"
+        },
+        {
+          "turn": 6,
+          "type": "OCCUPATION",
+          "value": "디자이너"
+        },
+        {
+          "turn": 8,
+          "type": "AGE",
+          "value": 31
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D068",
+      "person_id": "P091",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "LOCATION",
+          "value": "소담시"
+        },
+        {
+          "turn": 16,
+          "type": "OCCUPATION",
+          "value": "사무직"
+        },
+        {
+          "turn": 19,
+          "type": "DOB",
+          "value": "1979-03-25"
+        },
+        {
+          "turn": 21,
+          "type": "ORG",
+          "value": "마루시스템즈"
+        },
+        {
+          "turn": 22,
+          "type": "ZIP5",
+          "value": "96001"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D069",
+      "person_id": "P054",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "DOB",
+          "value": "1990-05-16"
+        },
+        {
+          "turn": 4,
+          "type": "ZIP5",
+          "value": "92001"
+        },
+        {
+          "turn": 8,
+          "type": "SCHOOL",
+          "value": "별빛대학교"
+        },
+        {
+          "turn": 9,
+          "type": "LOCATION",
+          "value": "누리시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D070",
+      "person_id": "P172",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 10,
+          "type": "AGE",
+          "value": 46
+        },
+        {
+          "turn": 13,
+          "type": "OCCUPATION",
+          "value": "영업직"
+        },
+        {
+          "turn": 14,
+          "type": "ORG",
+          "value": "해솔소프트"
+        },
+        {
+          "turn": 15,
+          "type": "ZIP5",
+          "value": "91001"
+        },
+        {
+          "turn": 19,
+          "type": "LOCATION",
+          "value": "가람시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D071",
+      "person_id": "P069",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "LOCATION",
+          "value": "다온시"
+        },
+        {
+          "turn": 10,
+          "type": "ORG",
+          "value": "해솔의료원"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D072",
+      "person_id": "P180",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "ORG",
+          "value": "누리중학교"
+        },
+        {
+          "turn": 6,
+          "type": "SCHOOL",
+          "value": "물결대학교"
+        },
+        {
+          "turn": 7,
+          "type": "DOB",
+          "value": "1979-03-25"
+        },
+        {
+          "turn": 9,
+          "type": "ZIP5",
+          "value": "97002"
+        },
+        {
+          "turn": 22,
+          "type": "LOCATION",
+          "value": "나래시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D073",
+      "person_id": "P274",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "ZIP5",
+          "value": "98001"
+        },
+        {
+          "turn": 6,
+          "type": "AGE",
+          "value": 48
+        },
+        {
+          "turn": 14,
+          "type": "ORG",
+          "value": "다온과학연구소"
+        },
+        {
+          "turn": 15,
+          "type": "DOB",
+          "value": "1978-11-24"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D074",
+      "person_id": "P166",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "SCHOOL",
+          "value": "온샘대학교"
+        },
+        {
+          "turn": 8,
+          "type": "ORG",
+          "value": "해솔의료원"
+        },
+        {
+          "turn": 10,
+          "type": "OCCUPATION",
+          "value": "사무직"
+        },
+        {
+          "turn": 12,
+          "type": "LOCATION",
+          "value": "한울시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D075",
+      "person_id": "P019",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "LOCATION",
+          "value": "나래시"
+        },
+        {
+          "turn": 8,
+          "type": "SCHOOL",
+          "value": "별빛대학교"
+        },
+        {
+          "turn": 22,
+          "type": "OCCUPATION",
+          "value": "행정직"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D076",
+      "person_id": "P156",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "LOCATION",
+          "value": "가람시"
+        },
+        {
+          "turn": 4,
+          "type": "SCHOOL",
+          "value": "푸른숲대학교"
+        },
+        {
+          "turn": 7,
+          "type": "ORG",
+          "value": "누리중학교"
+        },
+        {
+          "turn": 9,
+          "type": "ZIP5",
+          "value": "91002"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D077",
+      "person_id": "P238",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "SCHOOL",
+          "value": "별빛대학교"
+        },
+        {
+          "turn": 3,
+          "type": "ZIP5",
+          "value": "97003"
+        },
+        {
+          "turn": 5,
+          "type": "LOCATION",
+          "value": "나래시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D078",
+      "person_id": "P044",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 4,
+          "type": "ZIP5",
+          "value": "91001"
+        },
+        {
+          "turn": 10,
+          "type": "LOCATION",
+          "value": "가람시"
+        },
+        {
+          "turn": 15,
+          "type": "ORG",
+          "value": "소담데이터"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D079",
+      "person_id": "P137",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "OCCUPATION",
+          "value": "회계사"
+        },
+        {
+          "turn": 10,
+          "type": "SCHOOL",
+          "value": "새봄대학교"
+        },
+        {
+          "turn": 15,
+          "type": "LOCATION",
+          "value": "마루시"
+        },
+        {
+          "turn": 16,
+          "type": "AGE",
+          "value": 48
+        },
+        {
+          "turn": 17,
+          "type": "ZIP5",
+          "value": "95003"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D080",
+      "person_id": "P187",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "DOB",
+          "value": "1980-11-07"
+        },
+        {
+          "turn": 5,
+          "type": "OCCUPATION",
+          "value": "교사"
+        },
+        {
+          "turn": 10,
+          "type": "LOCATION",
+          "value": "가람시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D081",
+      "person_id": "P063",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "DOB",
+          "value": "1976-04-27"
+        },
+        {
+          "turn": 6,
+          "type": "ZIP5",
+          "value": "96001"
+        },
+        {
+          "turn": 9,
+          "type": "ORG",
+          "value": "해솔소프트"
+        },
+        {
+          "turn": 16,
+          "type": "AGE",
+          "value": 50
+        },
+        {
+          "turn": 19,
+          "type": "LOCATION",
+          "value": "소담시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D082",
+      "person_id": "P235",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "ORG",
+          "value": "미르회계법인"
+        },
+        {
+          "turn": 6,
+          "type": "SCHOOL",
+          "value": "푸른숲대학교"
+        },
+        {
+          "turn": 14,
+          "type": "OCCUPATION",
+          "value": "회계사"
+        },
+        {
+          "turn": 16,
+          "type": "LOCATION",
+          "value": "다온시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D083",
+      "person_id": "P119",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 6,
+          "type": "OCCUPATION",
+          "value": "교사"
+        },
+        {
+          "turn": 7,
+          "type": "LOCATION",
+          "value": "소담시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D084",
+      "person_id": "P241",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "LOCATION",
+          "value": "한울시"
+        },
+        {
+          "turn": 6,
+          "type": "SCHOOL",
+          "value": "솔빛대학교"
+        },
+        {
+          "turn": 7,
+          "type": "DOB",
+          "value": "1978-12-19"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D085",
+      "person_id": "P070",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "SCHOOL",
+          "value": "한결대학교"
+        },
+        {
+          "turn": 3,
+          "type": "OCCUPATION",
+          "value": "교사"
+        },
+        {
+          "turn": 15,
+          "type": "LOCATION",
+          "value": "소담시"
+        },
+        {
+          "turn": 18,
+          "type": "AGE",
+          "value": 26
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D086",
+      "person_id": "P164",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "LOCATION",
+          "value": "누리시"
+        },
+        {
+          "turn": 13,
+          "type": "AGE",
+          "value": 46
+        },
+        {
+          "turn": 17,
+          "type": "SCHOOL",
+          "value": "새봄대학교"
+        },
+        {
+          "turn": 22,
+          "type": "DOB",
+          "value": "1980-11-21"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D087",
+      "person_id": "P264",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "AGE",
+          "value": 42
+        },
+        {
+          "turn": 4,
+          "type": "ORG",
+          "value": "소담데이터"
+        },
+        {
+          "turn": 7,
+          "type": "OCCUPATION",
+          "value": "사무직"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D088",
+      "person_id": "P273",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 8,
+          "type": "ORG",
+          "value": "한울병원"
+        },
+        {
+          "turn": 10,
+          "type": "LOCATION",
+          "value": "마루시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D089",
+      "person_id": "P057",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 5,
+          "type": "SCHOOL",
+          "value": "물결대학교"
+        },
+        {
+          "turn": 7,
+          "type": "OCCUPATION",
+          "value": "회계사"
+        },
+        {
+          "turn": 9,
+          "type": "DOB",
+          "value": "1986-01-24"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D090",
+      "person_id": "P176",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "LOCATION",
+          "value": "나래시"
+        },
+        {
+          "turn": 5,
+          "type": "OCCUPATION",
+          "value": "회계사"
+        },
+        {
+          "turn": 6,
+          "type": "SCHOOL",
+          "value": "달빛대학교"
+        },
+        {
+          "turn": 8,
+          "type": "DOB",
+          "value": "2000-02-22"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D091",
+      "person_id": "P084",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "ORG",
+          "value": "해솔의료원"
+        },
+        {
+          "turn": 4,
+          "type": "DOB",
+          "value": "1983-07-06"
+        },
+        {
+          "turn": 8,
+          "type": "AGE",
+          "value": 43
+        },
+        {
+          "turn": 11,
+          "type": "OCCUPATION",
+          "value": "사무직"
+        },
+        {
+          "turn": 15,
+          "type": "SCHOOL",
+          "value": "구름대학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D092",
+      "person_id": "P197",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 5,
+          "type": "AGE",
+          "value": 38
+        },
+        {
+          "turn": 7,
+          "type": "ZIP5",
+          "value": "96001"
+        },
+        {
+          "turn": 8,
+          "type": "OCCUPATION",
+          "value": "교사"
+        },
+        {
+          "turn": 9,
+          "type": "LOCATION",
+          "value": "소담시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D093",
+      "person_id": "P199",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 5,
+          "type": "OCCUPATION",
+          "value": "디자이너"
+        },
+        {
+          "turn": 7,
+          "type": "ZIP5",
+          "value": "91002"
+        },
+        {
+          "turn": 13,
+          "type": "AGE",
+          "value": 47
+        },
+        {
+          "turn": 14,
+          "type": "SCHOOL",
+          "value": "온샘대학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D094",
+      "person_id": "P015",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "DOB",
+          "value": "1980-03-28"
+        },
+        {
+          "turn": 5,
+          "type": "LOCATION",
+          "value": "한울시"
+        },
+        {
+          "turn": 9,
+          "type": "OCCUPATION",
+          "value": "통역사"
+        },
+        {
+          "turn": 17,
+          "type": "SCHOOL",
+          "value": "달빛대학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D095",
+      "person_id": "P249",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 5,
+          "type": "SCHOOL",
+          "value": "푸른숲대학교"
+        },
+        {
+          "turn": 16,
+          "type": "LOCATION",
+          "value": "마루시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D096",
+      "person_id": "P009",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 12,
+          "type": "OCCUPATION",
+          "value": "사무직"
+        },
+        {
+          "turn": 16,
+          "type": "ORG",
+          "value": "소담데이터"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D097",
+      "person_id": "P081",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 7,
+          "type": "LOCATION",
+          "value": "소담시"
+        },
+        {
+          "turn": 11,
+          "type": "ORG",
+          "value": "마루시스템즈"
+        },
+        {
+          "turn": 12,
+          "type": "SCHOOL",
+          "value": "물결대학교"
+        },
+        {
+          "turn": 15,
+          "type": "OCCUPATION",
+          "value": "사무직"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D098",
+      "person_id": "P103",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "ZIP5",
+          "value": "94002"
+        },
+        {
+          "turn": 4,
+          "type": "ORG",
+          "value": "가람중앙도서관"
+        },
+        {
+          "turn": 7,
+          "type": "OCCUPATION",
+          "value": "행정직"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D099",
+      "person_id": "P279",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 5,
+          "type": "LOCATION",
+          "value": "소담시"
+        },
+        {
+          "turn": 13,
+          "type": "SCHOOL",
+          "value": "구름대학교"
+        },
+        {
+          "turn": 18,
+          "type": "OCCUPATION",
+          "value": "개발자"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D100",
+      "person_id": "P290",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "OCCUPATION",
+          "value": "행정직"
+        },
+        {
+          "turn": 4,
+          "type": "DOB",
+          "value": "2000-05-05"
+        },
+        {
+          "turn": 15,
+          "type": "ZIP5",
+          "value": "91001"
+        },
+        {
+          "turn": 17,
+          "type": "LOCATION",
+          "value": "가람시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D101",
+      "person_id": "P055",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "SCHOOL",
+          "value": "푸른숲대학교"
+        },
+        {
+          "turn": 6,
+          "type": "ZIP5",
+          "value": "97003"
+        },
+        {
+          "turn": 9,
+          "type": "OCCUPATION",
+          "value": "사무직"
+        },
+        {
+          "turn": 16,
+          "type": "AGE",
+          "value": 38
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D102",
+      "person_id": "P146",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "ORG",
+          "value": "해솔의료원"
+        },
+        {
+          "turn": 13,
+          "type": "SCHOOL",
+          "value": "별빛대학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D103",
+      "person_id": "P265",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 11,
+          "type": "AGE",
+          "value": 41
+        },
+        {
+          "turn": 13,
+          "type": "LOCATION",
+          "value": "가람시"
+        },
+        {
+          "turn": 21,
+          "type": "ORG",
+          "value": "누리중학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D104",
+      "person_id": "P204",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "SCHOOL",
+          "value": "온샘대학교"
+        },
+        {
+          "turn": 4,
+          "type": "OCCUPATION",
+          "value": "개발자"
+        },
+        {
+          "turn": 8,
+          "type": "ORG",
+          "value": "소담데이터"
+        },
+        {
+          "turn": 10,
+          "type": "DOB",
+          "value": "1991-02-17"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D105",
+      "person_id": "P200",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 4,
+          "type": "SCHOOL",
+          "value": "나래대학교"
+        },
+        {
+          "turn": 15,
+          "type": "DOB",
+          "value": "1990-11-06"
+        },
+        {
+          "turn": 18,
+          "type": "OCCUPATION",
+          "value": "천문연구원"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D106",
+      "person_id": "P168",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "ZIP5",
+          "value": "91003"
+        },
+        {
+          "turn": 10,
+          "type": "SCHOOL",
+          "value": "한결대학교"
+        },
+        {
+          "turn": 11,
+          "type": "LOCATION",
+          "value": "가람시"
+        },
+        {
+          "turn": 12,
+          "type": "DOB",
+          "value": "1986-04-09"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D107",
+      "person_id": "P128",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "LOCATION",
+          "value": "마루시"
+        },
+        {
+          "turn": 7,
+          "type": "OCCUPATION",
+          "value": "사무직"
+        },
+        {
+          "turn": 9,
+          "type": "ZIP5",
+          "value": "95003"
+        },
+        {
+          "turn": 10,
+          "type": "ORG",
+          "value": "누리정보도서관"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D108",
+      "person_id": "P283",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 4,
+          "type": "ZIP5",
+          "value": "94003"
+        },
+        {
+          "turn": 8,
+          "type": "AGE",
+          "value": 38
+        },
+        {
+          "turn": 10,
+          "type": "DOB",
+          "value": "1988-05-30"
+        },
+        {
+          "turn": 11,
+          "type": "OCCUPATION",
+          "value": "연구원"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D109",
+      "person_id": "P165",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 8,
+          "type": "ORG",
+          "value": "소담데이터"
+        },
+        {
+          "turn": 15,
+          "type": "ZIP5",
+          "value": "96001"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D110",
+      "person_id": "P118",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "SCHOOL",
+          "value": "구름대학교"
+        },
+        {
+          "turn": 9,
+          "type": "LOCATION",
+          "value": "누리시"
+        },
+        {
+          "turn": 15,
+          "type": "OCCUPATION",
+          "value": "개발자"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D111",
+      "person_id": "P037",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 7,
+          "type": "LOCATION",
+          "value": "마루시"
+        },
+        {
+          "turn": 10,
+          "type": "SCHOOL",
+          "value": "나래대학교"
+        },
+        {
+          "turn": 11,
+          "type": "ORG",
+          "value": "마루시스템즈"
+        },
+        {
+          "turn": 12,
+          "type": "ZIP5",
+          "value": "95002"
+        },
+        {
+          "turn": 15,
+          "type": "DOB",
+          "value": "1996-04-11"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D112",
+      "person_id": "P068",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 7,
+          "type": "SCHOOL",
+          "value": "달빛대학교"
+        },
+        {
+          "turn": 10,
+          "type": "LOCATION",
+          "value": "누리시"
+        },
+        {
+          "turn": 13,
+          "type": "OCCUPATION",
+          "value": "교사"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D113",
+      "person_id": "P036",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 5,
+          "type": "AGE",
+          "value": 37
+        },
+        {
+          "turn": 6,
+          "type": "OCCUPATION",
+          "value": "디자이너"
+        },
+        {
+          "turn": 9,
+          "type": "DOB",
+          "value": "1989-01-23"
+        },
+        {
+          "turn": 10,
+          "type": "ZIP5",
+          "value": "92003"
+        },
+        {
+          "turn": 12,
+          "type": "SCHOOL",
+          "value": "온샘대학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D114",
+      "person_id": "P260",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "DOB",
+          "value": "1982-07-01"
+        },
+        {
+          "turn": 10,
+          "type": "SCHOOL",
+          "value": "솔빛대학교"
+        },
+        {
+          "turn": 13,
+          "type": "OCCUPATION",
+          "value": "행정직"
+        },
+        {
+          "turn": 15,
+          "type": "LOCATION",
+          "value": "한울시"
+        },
+        {
+          "turn": 16,
+          "type": "AGE",
+          "value": 44
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D115",
+      "person_id": "P144",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 5,
+          "type": "ZIP5",
+          "value": "91001"
+        },
+        {
+          "turn": 7,
+          "type": "ORG",
+          "value": "누리중학교"
+        },
+        {
+          "turn": 9,
+          "type": "LOCATION",
+          "value": "가람시"
+        },
+        {
+          "turn": 11,
+          "type": "AGE",
+          "value": 44
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D116",
+      "person_id": "P138",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "DOB",
+          "value": "1982-07-09"
+        },
+        {
+          "turn": 10,
+          "type": "SCHOOL",
+          "value": "달빛대학교"
+        },
+        {
+          "turn": 15,
+          "type": "AGE",
+          "value": 44
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D117",
+      "person_id": "P189",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "ORG",
+          "value": "누리정보도서관"
+        },
+        {
+          "turn": 12,
+          "type": "LOCATION",
+          "value": "누리시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D118",
+      "person_id": "P150",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 5,
+          "type": "DOB",
+          "value": "2001-02-27"
+        },
+        {
+          "turn": 6,
+          "type": "LOCATION",
+          "value": "다온시"
+        },
+        {
+          "turn": 7,
+          "type": "SCHOOL",
+          "value": "구름대학교"
+        },
+        {
+          "turn": 18,
+          "type": "OCCUPATION",
+          "value": "개발자"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D119",
+      "person_id": "P110",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 9,
+          "type": "LOCATION",
+          "value": "마루시"
+        },
+        {
+          "turn": 17,
+          "type": "ORG",
+          "value": "해솔의료원"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D120",
+      "person_id": "P183",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 4,
+          "type": "AGE",
+          "value": 38
+        },
+        {
+          "turn": 8,
+          "type": "ZIP5",
+          "value": "97003"
+        },
+        {
+          "turn": 10,
+          "type": "LOCATION",
+          "value": "나래시"
+        },
+        {
+          "turn": 11,
+          "type": "OCCUPATION",
+          "value": "행정직"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D121",
+      "person_id": "P203",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "DOB",
+          "value": "1973-07-22"
+        },
+        {
+          "turn": 12,
+          "type": "ZIP5",
+          "value": "98001"
+        },
+        {
+          "turn": 13,
+          "type": "SCHOOL",
+          "value": "온샘대학교"
+        },
+        {
+          "turn": 18,
+          "type": "OCCUPATION",
+          "value": "행정직"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D122",
+      "person_id": "P093",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "DOB",
+          "value": "2001-05-21"
+        },
+        {
+          "turn": 6,
+          "type": "LOCATION",
+          "value": "나래시"
+        },
+        {
+          "turn": 8,
+          "type": "ORG",
+          "value": "한결언어센터"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D123",
+      "person_id": "P212",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 4,
+          "type": "SCHOOL",
+          "value": "푸른숲대학교"
+        },
+        {
+          "turn": 12,
+          "type": "AGE",
+          "value": 46
+        },
+        {
+          "turn": 21,
+          "type": "LOCATION",
+          "value": "누리시"
+        },
+        {
+          "turn": 22,
+          "type": "OCCUPATION",
+          "value": "사무직"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D124",
+      "person_id": "P188",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "ZIP5",
+          "value": "94001"
+        },
+        {
+          "turn": 8,
+          "type": "OCCUPATION",
+          "value": "개발자"
+        },
+        {
+          "turn": 15,
+          "type": "DOB",
+          "value": "1975-07-25"
+        },
+        {
+          "turn": 16,
+          "type": "LOCATION",
+          "value": "해솔시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D125",
+      "person_id": "P131",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "SCHOOL",
+          "value": "물결대학교"
+        },
+        {
+          "turn": 5,
+          "type": "LOCATION",
+          "value": "한울시"
+        },
+        {
+          "turn": 10,
+          "type": "OCCUPATION",
+          "value": "사무직"
+        },
+        {
+          "turn": 16,
+          "type": "DOB",
+          "value": "1994-05-23"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D126",
+      "person_id": "P127",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "DOB",
+          "value": "1985-12-05"
+        },
+        {
+          "turn": 6,
+          "type": "AGE",
+          "value": 41
+        },
+        {
+          "turn": 7,
+          "type": "ZIP5",
+          "value": "95003"
+        },
+        {
+          "turn": 8,
+          "type": "ORG",
+          "value": "다온과학연구소"
+        },
+        {
+          "turn": 9,
+          "type": "OCCUPATION",
+          "value": "연구원"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D127",
+      "person_id": "P024",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 7,
+          "type": "OCCUPATION",
+          "value": "교사"
+        },
+        {
+          "turn": 8,
+          "type": "SCHOOL",
+          "value": "별빛대학교"
+        },
+        {
+          "turn": 10,
+          "type": "DOB",
+          "value": "1979-10-01"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D128",
+      "person_id": "P299",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 7,
+          "type": "LOCATION",
+          "value": "다온시"
+        },
+        {
+          "turn": 15,
+          "type": "DOB",
+          "value": "1992-05-22"
+        },
+        {
+          "turn": 17,
+          "type": "AGE",
+          "value": 34
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D129",
+      "person_id": "P029",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "ZIP5",
+          "value": "93003"
+        },
+        {
+          "turn": 7,
+          "type": "LOCATION",
+          "value": "다온시"
+        },
+        {
+          "turn": 12,
+          "type": "DOB",
+          "value": "2001-01-13"
+        },
+        {
+          "turn": 18,
+          "type": "SCHOOL",
+          "value": "한결대학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D130",
+      "person_id": "P040",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 4,
+          "type": "LOCATION",
+          "value": "소담시"
+        },
+        {
+          "turn": 15,
+          "type": "ZIP5",
+          "value": "96003"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D131",
+      "person_id": "P161",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 10,
+          "type": "DOB",
+          "value": "1999-10-07"
+        },
+        {
+          "turn": 11,
+          "type": "SCHOOL",
+          "value": "물결대학교"
+        },
+        {
+          "turn": 12,
+          "type": "ZIP5",
+          "value": "92002"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D132",
+      "person_id": "P258",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 4,
+          "type": "DOB",
+          "value": "1992-06-21"
+        },
+        {
+          "turn": 6,
+          "type": "AGE",
+          "value": 34
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D133",
+      "person_id": "P109",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 5,
+          "type": "ZIP5",
+          "value": "93002"
+        },
+        {
+          "turn": 7,
+          "type": "ORG",
+          "value": "마루시스템즈"
+        },
+        {
+          "turn": 8,
+          "type": "AGE",
+          "value": 26
+        },
+        {
+          "turn": 11,
+          "type": "DOB",
+          "value": "2000-05-05"
+        },
+        {
+          "turn": 19,
+          "type": "LOCATION",
+          "value": "다온시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D134",
+      "person_id": "P153",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "AGE",
+          "value": 36
+        },
+        {
+          "turn": 5,
+          "type": "ORG",
+          "value": "다온고등학교"
+        },
+        {
+          "turn": 6,
+          "type": "DOB",
+          "value": "1990-11-06"
+        },
+        {
+          "turn": 9,
+          "type": "LOCATION",
+          "value": "나래시"
+        },
+        {
+          "turn": 11,
+          "type": "SCHOOL",
+          "value": "솔빛대학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D135",
+      "person_id": "P201",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "AGE",
+          "value": 49
+        },
+        {
+          "turn": 8,
+          "type": "DOB",
+          "value": "1977-06-16"
+        },
+        {
+          "turn": 12,
+          "type": "ZIP5",
+          "value": "95003"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D136",
+      "person_id": "P099",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "ORG",
+          "value": "다온고등학교"
+        },
+        {
+          "turn": 5,
+          "type": "LOCATION",
+          "value": "가람시"
+        },
+        {
+          "turn": 14,
+          "type": "DOB",
+          "value": "1994-01-04"
+        },
+        {
+          "turn": 17,
+          "type": "ZIP5",
+          "value": "91003"
+        },
+        {
+          "turn": 24,
+          "type": "OCCUPATION",
+          "value": "교사"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D137",
+      "person_id": "P275",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "DOB",
+          "value": "1995-08-03"
+        },
+        {
+          "turn": 6,
+          "type": "SCHOOL",
+          "value": "별빛대학교"
+        },
+        {
+          "turn": 8,
+          "type": "AGE",
+          "value": 31
+        },
+        {
+          "turn": 9,
+          "type": "OCCUPATION",
+          "value": "교사"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D138",
+      "person_id": "P167",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 10,
+          "type": "OCCUPATION",
+          "value": "연구원"
+        },
+        {
+          "turn": 11,
+          "type": "ORG",
+          "value": "소담데이터"
+        },
+        {
+          "turn": 15,
+          "type": "ZIP5",
+          "value": "92001"
+        },
+        {
+          "turn": 17,
+          "type": "DOB",
+          "value": "1973-07-22"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D139",
+      "person_id": "P286",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 7,
+          "type": "DOB",
+          "value": "1984-02-21"
+        },
+        {
+          "turn": 8,
+          "type": "AGE",
+          "value": 42
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D140",
+      "person_id": "P263",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "OCCUPATION",
+          "value": "디자이너"
+        },
+        {
+          "turn": 6,
+          "type": "SCHOOL",
+          "value": "한결대학교"
+        },
+        {
+          "turn": 10,
+          "type": "DOB",
+          "value": "1981-11-28"
+        },
+        {
+          "turn": 15,
+          "type": "AGE",
+          "value": 45
+        },
+        {
+          "turn": 17,
+          "type": "LOCATION",
+          "value": "해솔시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D141",
+      "person_id": "P065",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 18,
+          "type": "ZIP5",
+          "value": "95002"
+        },
+        {
+          "turn": 19,
+          "type": "DOB",
+          "value": "1985-05-29"
+        },
+        {
+          "turn": 20,
+          "type": "AGE",
+          "value": 41
+        },
+        {
+          "turn": 21,
+          "type": "LOCATION",
+          "value": "마루시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D142",
+      "person_id": "P142",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 13,
+          "type": "SCHOOL",
+          "value": "새봄대학교"
+        },
+        {
+          "turn": 17,
+          "type": "LOCATION",
+          "value": "나래시"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D143",
+      "person_id": "P003",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "LOCATION",
+          "value": "다온시"
+        },
+        {
+          "turn": 4,
+          "type": "OCCUPATION",
+          "value": "교사"
+        },
+        {
+          "turn": 7,
+          "type": "ORG",
+          "value": "가람초등학교"
+        },
+        {
+          "turn": 9,
+          "type": "SCHOOL",
+          "value": "푸른숲대학교"
+        },
+        {
+          "turn": 12,
+          "type": "DOB",
+          "value": "1997-11-05"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D144",
+      "person_id": "P030",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 11,
+          "type": "OCCUPATION",
+          "value": "디자이너"
+        },
+        {
+          "turn": 14,
+          "type": "ZIP5",
+          "value": "97001"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D145",
+      "person_id": "P185",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "AGE",
+          "value": 29
+        },
+        {
+          "turn": 6,
+          "type": "OCCUPATION",
+          "value": "교사"
+        },
+        {
+          "turn": 7,
+          "type": "SCHOOL",
+          "value": "달빛대학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D146",
+      "person_id": "P202",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 3,
+          "type": "OCCUPATION",
+          "value": "행정직"
+        },
+        {
+          "turn": 5,
+          "type": "LOCATION",
+          "value": "해솔시"
+        },
+        {
+          "turn": 16,
+          "type": "SCHOOL",
+          "value": "솔빛대학교"
+        },
+        {
+          "turn": 22,
+          "type": "ORG",
+          "value": "가람중앙도서관"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D147",
+      "person_id": "P088",
+      "num_turns": 18,
+      "disclosures": [
+        {
+          "turn": 4,
+          "type": "DOB",
+          "value": "1972-03-12"
+        },
+        {
+          "turn": 12,
+          "type": "AGE",
+          "value": 54
+        },
+        {
+          "turn": 14,
+          "type": "SCHOOL",
+          "value": "나래대학교"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D148",
+      "person_id": "P231",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 1,
+          "type": "AGE",
+          "value": 26
+        },
+        {
+          "turn": 9,
+          "type": "ZIP5",
+          "value": "96001"
+        },
+        {
+          "turn": 10,
+          "type": "ORG",
+          "value": "한울병원"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D149",
+      "person_id": "P076",
+      "num_turns": 24,
+      "disclosures": [
+        {
+          "turn": 12,
+          "type": "ORG",
+          "value": "마루시스템즈"
+        },
+        {
+          "turn": 14,
+          "type": "LOCATION",
+          "value": "나래시"
+        },
+        {
+          "turn": 22,
+          "type": "DOB",
+          "value": "1998-01-17"
+        },
+        {
+          "turn": 24,
+          "type": "OCCUPATION",
+          "value": "개발자"
+        }
+      ]
+    },
+    {
+      "dialogue_id": "D150",
+      "person_id": "P287",
+      "num_turns": 12,
+      "disclosures": [
+        {
+          "turn": 2,
+          "type": "DOB",
+          "value": "1988-10-09"
+        },
+        {
+          "turn": 3,
+          "type": "LOCATION",
+          "value": "나래시"
+        },
+        {
+          "turn": 4,
+          "type": "ORG",
+          "value": "마루시스템즈"
+        },
+        {
+          "turn": 9,
+          "type": "SCHOOL",
+          "value": "물결대학교"
+        },
+        {
+          "turn": 10,
+          "type": "ZIP5",
+          "value": "97002"
+        }
+      ]
+    }
+  ]
+}
